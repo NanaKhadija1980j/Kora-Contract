@@ -21,6 +21,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CONTRACTS_DIR = REPO_ROOT / "contracts"
 BASELINE_FILE = Path(__file__).resolve().parent / "unbounded_loop_baseline.txt"
